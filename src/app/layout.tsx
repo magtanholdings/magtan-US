@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     type: "website",
   },
   icons: {
-    icon: "/magtan-logo.png",
-    apple: "/magtan-logo.png",
+    icon: "/magtan-icon.png",
+    apple: "/magtan-icon.png",
   },
 };
 

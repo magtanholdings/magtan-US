@@ -51,9 +51,9 @@ export default function Header() {
             <Image
               src="/magtan-logo.png"
               alt="MAGTAN INTERNATIONAL HOLDINGS INC"
-              width={280}
-              height={130}
-              className="h-14 sm:h-16 md:h-20 w-auto object-contain transition-transform duration-200 group-hover:scale-105 drop-shadow-[0_0_18px_rgba(56,189,248,0.35)]"
+              width={254}
+              height={80}
+              className="h-12 sm:h-14 md:h-[68px] w-auto object-contain transition-transform duration-200 group-hover:scale-105 drop-shadow-[0_0_18px_rgba(56,189,248,0.35)]"
               priority
             />
           </Link>

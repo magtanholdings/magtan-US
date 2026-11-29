@@ -66,9 +66,9 @@ export default function Footer() {
               <Image
                 src="/magtan-logo.png"
                 alt="MAGTAN INTERNATIONAL HOLDINGS INC"
-                width={220}
-                height={103}
-                className="h-14 sm:h-16 w-auto object-contain transition-transform duration-200 group-hover:scale-105 drop-shadow-[0_0_15px_rgba(56,189,248,0.3)]"
+                width={240}
+                height={76}
+                className="h-12 sm:h-14 w-auto object-contain transition-transform duration-200 group-hover:scale-105 drop-shadow-[0_0_15px_rgba(56,189,248,0.3)]"
               />
             </Link>
             <p className="text-white font-bold text-base sm:text-lg leading-snug tracking-tight">
