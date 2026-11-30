@@ -64,11 +64,11 @@ export default function Footer() {
           <motion.div className="space-y-3" variants={columnVariants}>
             <Link href="/" className="inline-block py-1 group">
               <Image
-                src="/magtan-logo.png"
+                src="/magtan-logo.png?v=3"
                 alt="MAGTAN INTERNATIONAL HOLDINGS INC"
-                width={240}
-                height={76}
-                className="h-12 sm:h-14 w-auto object-contain transition-transform duration-200 group-hover:scale-105 drop-shadow-[0_0_15px_rgba(56,189,248,0.3)]"
+                width={216}
+                height={51}
+                className="h-10 sm:h-12 w-auto object-contain transition-transform duration-200 group-hover:scale-105 drop-shadow-[0_0_15px_rgba(56,189,248,0.3)]"
               />
             </Link>
             <p className="text-white font-bold text-base sm:text-lg leading-snug tracking-tight">

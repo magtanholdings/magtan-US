@@ -49,11 +49,11 @@ export default function Header() {
           {/* Official Company Logo */}
           <Link href="/" className="flex items-center shrink-0 group">
             <Image
-              src="/magtan-logo.png"
+              src="/magtan-logo.png?v=3"
               alt="MAGTAN INTERNATIONAL HOLDINGS INC"
-              width={254}
-              height={80}
-              className="h-12 sm:h-14 md:h-[68px] w-auto object-contain transition-transform duration-200 group-hover:scale-105 drop-shadow-[0_0_18px_rgba(56,189,248,0.35)]"
+              width={236}
+              height={56}
+              className="h-10 sm:h-12 md:h-[54px] w-auto object-contain transition-transform duration-200 group-hover:scale-105 drop-shadow-[0_0_18px_rgba(56,189,248,0.35)]"
               priority
             />
           </Link>

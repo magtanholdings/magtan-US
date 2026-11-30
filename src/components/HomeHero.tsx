@@ -56,10 +56,7 @@ export default function HomeHero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.4 }}
             >
-              One Vision.{' '}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-sky-400 to-blue-500 drop-shadow-[0_0_30px_rgba(0,240,255,0.4)]">
-                A Global Future.
-              </span>
+              One Vision. A Global Future.
             </motion.h1>
 
             {/* Core Description — Clean Slate Body */}
