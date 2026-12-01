@@ -18,6 +18,61 @@ const legalLinks = [
   { href: '/refund-policy', label: 'Refund & Cancellation Policy' },
 ];
 
+const contactItems = [
+  {
+    label: 'Email',
+    icon: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.75} aria-hidden="true">
+        <path strokeLinecap="round" strokeLinejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+      </svg>
+    ),
+    content: (
+      <a
+        href="mailto:business@magtanholdings.com"
+        className="text-slate-200 hover:text-cyan-300 transition-colors duration-200 break-all"
+      >
+        business@magtanholdings.com
+      </a>
+    ),
+  },
+  {
+    label: 'Telephone',
+    icon: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.75} aria-hidden="true">
+        <path strokeLinecap="round" strokeLinejoin="round" d="M13 2a9 9 0 0 1 9 9" />
+        <path strokeLinecap="round" strokeLinejoin="round" d="M13 6a5 5 0 0 1 5 5" />
+        <path strokeLinecap="round" strokeLinejoin="round" d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384z" />
+      </svg>
+    ),
+    content: (
+      <div className="space-y-1 text-slate-200">
+        <a
+          href="tel:+918098566616"
+          className="block hover:text-cyan-300 transition-colors duration-200 font-mono"
+        >
+          +91 80985 66616
+        </a>
+        <a
+          href="tel:+919025796305"
+          className="block hover:text-cyan-300 transition-colors duration-200 font-mono"
+        >
+          +91 90257 96305
+        </a>
+      </div>
+    ),
+  },
+  {
+    label: 'Jurisdiction',
+    icon: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.75} aria-hidden="true">
+        <path strokeLinecap="round" strokeLinejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+        <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+      </svg>
+    ),
+    content: <p className="text-slate-300">Delaware, United States</p>,
+  },
+];
+
 const columnVariants = {
   hidden: { opacity: 0, y: 25 },
   visible: {
@@ -51,7 +106,7 @@ export default function Footer() {
       {/* Main Footer Content */}
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-16">
         <motion.div
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8 items-start"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.05fr_0.8fr_1fr_1.15fr] gap-10 lg:gap-8 items-start"
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.1 }}
@@ -134,42 +189,19 @@ export default function Footer() {
               Contact Us
             </h4>
             <div className="space-y-4 text-sm">
-              <div>
-                <p className="text-cyan-300/80 text-xs font-semibold tracking-wider uppercase mb-1">
-                  Email
-                </p>
-                <a
-                  href="mailto:business@magtanholdings.com"
-                  className="text-slate-200 hover:text-cyan-300 transition-colors duration-200 break-all"
-                >
-                  business@magtanholdings.com
-                </a>
-              </div>
-              <div>
-                <p className="text-cyan-300/80 text-xs font-semibold tracking-wider uppercase mb-1">
-                  Telephone
-                </p>
-                <div className="space-y-1 text-slate-200">
-                  <a
-                    href="tel:+918098566616"
-                    className="block hover:text-cyan-300 transition-colors duration-200 font-mono"
-                  >
-                    +91 80985 66616
-                  </a>
-                  <a
-                    href="tel:+919025796305"
-                    className="block hover:text-cyan-300 transition-colors duration-200 font-mono"
-                  >
-                    +91 90257 96305
-                  </a>
+              {contactItems.map((item) => (
+                <div key={item.label} className="flex items-start gap-3 group">
+                  <div className="w-8 h-8 rounded-lg bg-cyan-500/10 border border-cyan-400/25 flex items-center justify-center shrink-0 text-cyan-300 mt-0.5 shadow-[0_0_10px_rgba(0,240,255,0.12)] group-hover:border-cyan-400/50 group-hover:bg-cyan-500/15 group-hover:shadow-[0_0_14px_rgba(0,240,255,0.22)] transition-all duration-200">
+                    {item.icon}
+                  </div>
+                  <div className="min-w-0">
+                    <p className="text-cyan-300/80 text-xs font-semibold tracking-wider uppercase mb-1">
+                      {item.label}
+                    </p>
+                    {item.content}
+                  </div>
                 </div>
-              </div>
-              <div>
-                <p className="text-cyan-300/80 text-xs font-semibold tracking-wider uppercase mb-1">
-                  Jurisdiction
-                </p>
-                <p className="text-slate-300">Delaware, United States</p>
-              </div>
+              ))}
             </div>
           </motion.div>
         </motion.div>

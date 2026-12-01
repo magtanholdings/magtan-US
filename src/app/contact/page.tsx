@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import PageHero from '@/components/PageHero';
 import SectionHeading from '@/components/SectionHeading';
 import ContactForm from '@/components/ContactForm';
+import DelawareLocationMap from '@/components/DelawareLocationMap';
 import FadeIn from '@/components/animations/FadeIn';
 import StaggerContainer from '@/components/animations/StaggerContainer';
 import StaggerItem from '@/components/animations/StaggerItem';
@@ -92,8 +93,29 @@ export default function ContactPage() {
         </div>
       </section>
 
+      {/* ============ LIVE DELAWARE MAP (DARK CYBER GLASS) ============ */}
+      <section className="bg-[#040D1A] py-12 md:py-16 relative overflow-hidden text-white border-b border-cyan-500/15">
+        <InteractiveParticles theme="dark" density="low" maxDistance={120} mouseRadius={150} />
+        <ParallaxFloat className="-top-20 left-1/4 w-80 h-80 bg-cyan-500/[0.06] rounded-full blur-3xl" speed={0.15} />
+
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl mx-auto text-center">
+            <SectionHeading
+              label="Corporate Jurisdiction"
+              title="Delaware, United States"
+              align="center"
+              light
+            />
+          </div>
+
+          <FadeIn delay={0.15}>
+            <DelawareLocationMap />
+          </FadeIn>
+        </div>
+      </section>
+
       {/* ============ QUICK CONTACT STAT CARDS (DARK CYBER GLASS) ============ */}
-      <section className="bg-[#040D1A] section-padding relative overflow-hidden text-white">
+      <section className="bg-[#020712] section-padding relative overflow-hidden text-white">
         <InteractiveParticles theme="dark" density="low" maxDistance={120} mouseRadius={150} />
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
